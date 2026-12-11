@@ -1,9 +1,10 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'tots-loading-factory',
   templateUrl: './loading-factory.component.html',
   styleUrls: ['./loading-factory.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class LoadingFactoryComponent {
